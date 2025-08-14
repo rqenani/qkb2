@@ -1,0 +1,402 @@
+[
+  {
+    "Field": "1",
+    "Emri_subjektit": "Rrahim Gura",
+    "NIPTNUIS": "M53023201U",
+    "Adresa": "Lagjja nr.1, Rr. Nacionale, ZK 2446, pasuria 8/407",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 1
+  },
+  {
+    "Field": "2",
+    "Emri_subjektit": "Arzen Ruçi",
+    "NIPTNUIS": "M52703203B",
+    "Adresa": "Elbasan, Elbasan",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 2
+  },
+  {
+    "Field": "3",
+    "Emri_subjektit": "“OSS Service International” sh.p.k.",
+    "NIPTNUIS": "M53004204S",
+    "Adresa": "Lagjja 28 Nëntori, nd. 109/1, ZK 8523, pasuria 8/371-n.8",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Demir Jahja (26/05/2025–25/05/2030)",
+    "Ortaket": "Demir Jahja 50%, Alberto Poma 50%",
+    "id": 3
+  },
+  {
+    "Field": "4",
+    "Emri_subjektit": "Ervin Samurri",
+    "NIPTNUIS": "M53204206R",
+    "Adresa": "Lagjja 5 Maj, pasaj nr.6, Kati 1",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 4
+  },
+  {
+    "Field": "5",
+    "Emri_subjektit": "Blerta Gjevori",
+    "NIPTNUIS": "L72707206A",
+    "Adresa": "Lagjja 5 Maj, Rr. Abdullah Rashkuli, ZK 8525",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 5
+  },
+  {
+    "Field": "6",
+    "Emri_subjektit": "Flavio Poroçani",
+    "NIPTNUIS": "M22011011T",
+    "Adresa": "Lagjja Visarion Xhuvani, Rr. Jeronim de Rada",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 6
+  },
+  {
+    "Field": "7",
+    "Emri_subjektit": "Elinor Bajraktari",
+    "NIPTNUIS": "M42126005J",
+    "Adresa": "Lagjja 5 Maj, Rr. 28 Nëntori",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 7
+  },
+  {
+    "Field": "8",
+    "Emri_subjektit": "“Mountain Travel.al” sh.p.k.",
+    "NIPTNUIS": "M22729201U",
+    "Adresa": "Lagjja Luigj Gurakuqi, Rr. 11 Nëntori, pall. 38, kati 1",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Viserjon Gogu (03/12/2024–02/12/2027)",
+    "Ortaket": "Andi Bezati 100%",
+    "id": 8
+  },
+  {
+    "Field": "9",
+    "Emri_subjektit": "Gazmir Velencia",
+    "NIPTNUIS": "M42914201A",
+    "Adresa": "Elbasan, “Skampini”, kati përdhe",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 9
+  },
+  {
+    "Field": "10",
+    "Emri_subjektit": "Agron Kurti",
+    "NIPTNUIS": "L83526202O",
+    "Adresa": "Lagjja Aqif Pasha, ish magazinat e naftës",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 10
+  },
+  {
+    "Field": "11",
+    "Emri_subjektit": "Jonida Mustafaraj",
+    "NIPTNUIS": "L72713201N",
+    "Adresa": "Lagjja 5 Maj, Rr. 28 Nëntori, ZK 8525, pasuria 23/118-N-30, kati 3",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 11
+  },
+  {
+    "Field": "12",
+    "Emri_subjektit": "Pinsitalia sh.p.k.",
+    "NIPTNUIS": "M52531203U",
+    "Adresa": "Lagjja Luigj Gurakuqi, pasuria 7/27-N.23, ZK 8521",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Festim Bahiti (15/04/2025–14/04/2030)",
+    "Ortaket": "Migena Stafa 51%, Andi Bezati 49%",
+    "id": 12
+  },
+  {
+    "Field": "13",
+    "Emri_subjektit": "Sidorela Samurri",
+    "NIPTNUIS": "M52617202O",
+    "Adresa": "Lagjja 5 Maj, Pall. 749, Kati 1, pasuria 26/198 N.6, ZK 8525",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 13
+  },
+  {
+    "Field": "14",
+    "Emri_subjektit": "Endrit Çili",
+    "NIPTNUIS": "M23316201O",
+    "Adresa": "Lagjja Çlirimi, Pall. 424/7, Kati 1, ZK 8522, pasuria 8/232-N4",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 14
+  },
+  {
+    "Field": "15",
+    "Emri_subjektit": "PRESS POINT ELBASAN (PPE) sh.p.k.",
+    "NIPTNUIS": "K93615201A",
+    "Adresa": "Lagjja Luigj Gurakuqi, Rr. 11 Nëntori, Pall. 38, Elbasan",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Marinela Arapi (04/04/2022–04/04/2027)",
+    "Ortaket": "AGIMI PRESS POINT 85%, Bashkia Elbasan 15%",
+    "id": 15
+  },
+  {
+    "Field": "16",
+    "Emri_subjektit": "Rubin Qenani",
+    "NIPTNUIS": "M02516201Q",
+    "Adresa": "Lagjja 28 Nëntori, nd. 109/1, ZK 8523, pasuria 8/371-n.8",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 16
+  },
+  {
+    "Field": "17",
+    "Emri_subjektit": "HAXHI TIRANA",
+    "NIPTNUIS": "K62710204U",
+    "Adresa": "Lagjja Luigj Gurakuqi, Elbasan",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 17
+  },
+  {
+    "Field": "18",
+    "Emri_subjektit": "Luxhin Tirana",
+    "NIPTNUIS": "M23421203M",
+    "Adresa": "Lagjja “Luigj Gurakuqi”, Rr. 11 Nëntori, nd. 40, Kati I, nr.2",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 18
+  },
+  {
+    "Field": "19",
+    "Emri_subjektit": "GURA SH.P.K",
+    "NIPTNUIS": "M48103601C",
+    "Adresa": "Librazhd, Lagjja nr.1, Rr. Nacionale, ZK 2446, pasuria 8/407",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Rrahim Gura (24/06/2024–24/06/2029)",
+    "Ortaket": "Rrahim Gura 100%",
+    "id": 19
+  },
+  {
+    "Field": "20",
+    "Emri_subjektit": "Xhevahir Ruçi",
+    "NIPTNUIS": "M52516204A",
+    "Adresa": "(vend aktiviteti i lidhur me automjetin DACIA SANDERO, Elbasan)",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 20
+  },
+  {
+    "Field": "21",
+    "Emri_subjektit": "NIKOLA KOPERNIKU",
+    "NIPTNUIS": "K63315201L",
+    "Adresa": "Rruga “11 Nëntori”, Lagjja “Qemal Stafa”, Elbasan",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Teuta Radoniqi (13/08/2021–13/08/2026)",
+    "Ortaket": "Teuta Radoniqi 50%; Natasha Poroçani 50%",
+    "id": 21
+  },
+  {
+    "Field": "22",
+    "Emri_subjektit": "STAFA – UNION",
+    "NIPTNUIS": "K82801210B",
+    "Adresa": "— (ekstrakti i thjeshtë nuk shfaq adresën; nëse do, e nxjerr nga historiku i plotë)",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Miranda Stafa (20/07/2020–19/07/2025)",
+    "Ortaket": "Andi Bezati 75.5%; Fisnik Stafa 24.5%",
+    "id": 22
+  },
+  {
+    "Field": "#",
+    "Emri_subjektit": "Emri subjektit",
+    "NIPTNUIS": "NIPT/NUIS",
+    "Adresa": "Adresa (zyra qendrore)",
+    "Forma_ligjore": "Forma ligjore",
+    "Administrator_afati": "Administratori (afati)",
+    "Ortaket": "Ortakët",
+    "id": 23
+  },
+  {
+    "Field": "1",
+    "Emri_subjektit": "ALBMINE & CHROME",
+    "NIPTNUIS": "L52228034M",
+    "Adresa": "Bulqizë, Lagjja Minatori, Sheshi Sheh Fejza, nr. pasurie 2/389, ZK 8612",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Maksim Jangulli (11/10/2022–11/10/2027); Veap Halili (12/02/2024–12/02/2026, administrator lokal me kufizime)",
+    "Ortaket": "Maksim Jangulli 100%",
+    "id": 24
+  },
+  {
+    "Field": "2",
+    "Emri_subjektit": "Marin Beluli",
+    "NIPTNUIS": "M12912204K",
+    "Adresa": "Elbasan, Lagjja Çlirimi, Rr. Fehmi Kotherja, “Karoli bloc”",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "— (Status: Pezulluar, 27/05/2025)",
+    "id": 25
+  },
+  {
+    "Field": "3",
+    "Emri_subjektit": "BAÇI – EL 2003 SH.P.K",
+    "NIPTNUIS": "K42724211C",
+    "Adresa": "Elbasan, Bradashesh, Fsh. Katundi i Ri (Komuna Bradashesh)",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Nazmi Baku (17/03/2021–16/03/2026)",
+    "Ortaket": "Nazmi Baku 100%",
+    "id": 26
+  },
+  {
+    "Field": "4",
+    "Emri_subjektit": "DEVIDON",
+    "NIPTNUIS": "L12608207E",
+    "Adresa": "Elbasan, Lagjja Skënderbej, Rr. Dyli Haxhire, godinë 2-katëshe, nr. pasurie 127/1/15, ZK 8526",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Qerim Dervishi (07/05/2024–06/05/2027)",
+    "Ortaket": "Qerim Dervishi 100%",
+    "id": 27
+  },
+  {
+    "Field": "5",
+    "Emri_subjektit": "Eldi Beshiri",
+    "NIPTNUIS": "L52529202B",
+    "Adresa": "Tiranë, Rr. “Eduard Mano”, ZK 3292, nr. pasurie 153/126-N7, Selitë",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "— (Status: Aktiv)",
+    "id": 28
+  },
+  {
+    "Field": "6",
+    "Emri_subjektit": "GRUPI TRANS",
+    "NIPTNUIS": "L66518401F",
+    "Adresa": "Bulqizë, Lagjja Minatori, Rr. Sami Frashëri, obj. nr. pasurie 1/347-N1, ZK 8612",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Izet Hysa (11/03/2024–10/03/2027)",
+    "Ortaket": "Izet Hysa 100%",
+    "id": 29
+  },
+  {
+    "Field": "7",
+    "Emri_subjektit": "ILIR HOXHA",
+    "NIPTNUIS": "K32617219E",
+    "Adresa": "Elbasan, L. “29 Nëntori”, Ura Zaranika (ka edhe adresë dytësore: Lagjja “Luigj Gurakuqi”, Rr. 11 Nëntori, kati 1)",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "—",
+    "id": 30
+  },
+  {
+    "Field": "8",
+    "Emri_subjektit": "ILIR MUSTAFARAJ",
+    "NIPTNUIS": "K72729219C",
+    "Adresa": "Elbasan, L. “Dyli Haxhire”",
+    "Forma_ligjore": "Person Fizik",
+    "Administrator_afati": "—",
+    "Ortaket": "— (Status: Aktiv)",
+    "id": 31
+  },
+  {
+    "Field": "9",
+    "Emri_subjektit": "IMPERIAL IH",
+    "NIPTNUIS": "M52614205A",
+    "Adresa": "Elbasan, Lagjja “Dyli Haxhire”, Ura Zaranika, Hotel Imperial, ZK 8523 (nr. pasurie 391/3 & 391/2-ND)",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Brian Hoxha (13/02/2025–13/02/2030)",
+    "Ortaket": "Brian Hoxha 25%; Brikena Hoxha 75%",
+    "id": 32
+  },
+  {
+    "Field": "10",
+    "Emri_subjektit": "AGIMI-UNION",
+    "NIPTNUIS": "K82802203A",
+    "Adresa": "Elbasan, Lagjja “Luigj Gurakuqi”, Rr. 11 Nëntori, Pall. 38",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Andi Bezati (11/01/2016–17/12/2025)",
+    "Ortaket": "Andi Bezati 100%",
+    "id": 33
+  },
+  {
+    "Field": "11",
+    "Emri_subjektit": "INFINERT+",
+    "NIPTNUIS": "M38724101C",
+    "Adresa": "Peqin, Lagjja Nr.1, Rr. Nacionale, pas. 58/23",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Arlind Hasa (06/05/2025–05/05/2030)",
+    "Ortaket": "Skënder Hasa 100%",
+    "id": 34
+  },
+  {
+    "Field": "12",
+    "Emri_subjektit": "ISAKU",
+    "NIPTNUIS": "J96829402J",
+    "Adresa": "Bulqizë, Lagjja Minatori, Sheshi Sheh Fejza, pas. 2/389, ZK 8612",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Maksim Jangulli (05/07/2025–04/07/2030)",
+    "Ortaket": "KEVGER (ortak i vetëm)",
+    "id": 35
+  },
+  {
+    "Field": "13",
+    "Emri_subjektit": "KAVEX – ELBASAN TOBACCO CO SA",
+    "NIPTNUIS": "J62903373O",
+    "Adresa": "Elbasan, Lagjja Shënkoll",
+    "Forma_ligjore": "SHA",
+    "Administrator_afati": "Christina Synodi (03/03/2025–03/03/2028)",
+    "Ortaket": "Nicos Gleoudis Kavex S.A 70.62%; Marketing & Distribution 29.38%",
+    "id": 36
+  },
+  {
+    "Field": "14",
+    "Emri_subjektit": "KEVGER",
+    "NIPTNUIS": "L06410401C",
+    "Adresa": "Bulqizë, Lagjja Minatori, Rr. e Pazarit, pas. 2148/3, ZK 8612",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Veap Halili (07/08/2023–06/08/2028)",
+    "Ortaket": "Ilirjan Jangulli 100%",
+    "id": 37
+  },
+  {
+    "Field": "15",
+    "Emri_subjektit": "LOLJA - B",
+    "NIPTNUIS": "L53231219V",
+    "Adresa": "Elbasan, Lagjja Emin Matraxhiu, Rr. Kozma Naska, pall. 53/1, hyrja 21",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Blerim Lolja (23/03/2021–22/03/2026)",
+    "Ortaket": "Blerim Lolja 100%",
+    "id": 38
+  },
+  {
+    "Field": "16",
+    "Emri_subjektit": "ULUSAL",
+    "NIPTNUIS": "M33508203U",
+    "Adresa": "(adresë e deklaruar: automjeti VW Caddy Maxi, AB787OC, VIN WV12ZZ2K29X086233)",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Mehtap Demircin (25/10/2023–24/10/2028)",
+    "Ortaket": "Mehtap Demircin 100%",
+    "id": 39
+  },
+  {
+    "Field": "17",
+    "Emri_subjektit": "AGIMI PRESS POINT",
+    "NIPTNUIS": "L22726202M",
+    "Adresa": "Elbasan, Lagjja Qemal Stafa, Rr. Rinia, ZK 8522, pas. 11/14+1-2, kod unik 8522006123",
+    "Forma_ligjore": "SHPK",
+    "Administrator_afati": "Rahmi Selamaj (16/03/2021–16/03/2026)",
+    "Ortaket": "Andi Bezati 51%; Rahmi Selamaj 49%",
+    "id": 40
+  }
+]

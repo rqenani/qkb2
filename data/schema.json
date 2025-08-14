@@ -1,0 +1,15 @@
+{
+  "name_key": "Emri_subjektit",
+  "nipt_key": "NIPTNUIS",
+  "address_key": "Adresa",
+  "forma_key": "Forma_ligjore",
+  "all_keys": [
+    "Field",
+    "Emri_subjektit",
+    "NIPTNUIS",
+    "Adresa",
+    "Forma_ligjore",
+    "Administrator_afati",
+    "Ortaket"
+  ]
+}
